@@ -1,0 +1,64 @@
+# Windows Install Guide
+
+## Windows is a bit finicky
+
+Gazee works just as well under Windows as it does Linux, however the path to setup is a bit finicky and requires a bit more user work. This guide will be detailed to reflect that.
+
+## Python Install
+
+Yes, we are starting this basic.
+
+Proceed to the [Python downloads page](https://www.python.org/downloads/) and grab your preferred architectures version of python 3.6.x
+
+During your install there is one critical step that should be handled.
+
+Select Add Python to PATH
+
+![Add Python to PATH](http://i.imgur.com/kdmqVf7.png)
+
+Everything else can be handled normally.
+
+## Unrar install
+
+Proceed to [rarlab](http://www.rarlab.com/download.htm) and download the Unrar for Windows package.
+
+Place this .exe in whatever path you like
+
+(If you have already installed the full WinRAR package, it is included in the default install)
+
+### Add Unrar to your PATH
+
+Now that you have Unrar on the system, it needs to be visible in your path.
+
+Proceed to Control Panel and open your System Properties
+
+Once there go to your Advanced Tab and select Environment Variables.
+
+![System Properties](http://i.imgur.com/PTP4so3.png)
+
+In the window that appears, select your current Path variable and hit edit.
+
+![Select Path](http://i.imgur.com/UUaWOrW.png)
+
+In this window, select new and add the full path to the directory that Unrar resides in. Hit Ok and that's it.
+
+![Select New](http://i.imgur.com/rIb5K9i.png)
+
+## Install Gazee
+
+Git on Windows is a pain in general. Github Desktop is finicky at the best of times and downright weird at the worst.
+
+I suggest something like [babun](https://babun.github.io/), a fully featured Cygwin install with all the normal packages you would want along for the ride for a *nix like shell.
+
+Either way you choose, you will need to git clone Gazee to the path you would like it to be run from.
+
+## Start up Gazee
+
+You can launch through Powershell, CMD or just by doubleclicking the Gazee.py in the filebrowser.
+
+    cd <your clone path>
+    python Gazee.py
+
+Whichever way you choose, Gazee will now be running semi in the foreground. Currently Gazee does not have an associated Windows Service, and I'm not too knowledgable in that area.
+
+If someone has experience or would like to tackle building a Windows Service for Gazee, it would be much appreciated.
