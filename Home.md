@@ -1,5 +1,7 @@
 # Welcome to the Gazee wiki!
 
+If you have any questions that aren't covered here or in the guides to your right, feel free to pop into the _#gazee_ channel over on [freenode](https://freenode.net/) IRC.
+
 ## F.A.Q.
 
 * **What comic archive formats do you support?**
