@@ -64,12 +64,13 @@ Once you have git installed, open either powershell or cmd and navigate to the d
 
     cd C:\your\install\path
     git clone https://github.com/hubbcaps/gazee.git
+    cd <your clone path>
+    pip install -r requirements.txt
 
 ## Start up Gazee
 
 You can launch through Powershell, CMD or just by doubleclicking the Gazee.py in the filebrowser.
 
-    cd <your clone path>
     python Gazee.py
 
 Whichever way you choose, Gazee will now be running semi in the foreground. Currently Gazee does not have an associated Windows Service, and I'm not too knowledgable in that area.
