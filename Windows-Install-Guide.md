@@ -52,7 +52,9 @@ You can [get that here](https://git-scm.com/download/win)
 
 The most important option in the install is one you need to select manually as the default install will not provide it:
 
-![git cmd](http://i.imgur.com/mSyPd32.png)
+![git cmd](http://i.imgur.com/eZK3fGn.png)
+
+This will hopefully properly insert C:\Program Files\Git\cmd into your Path environment variable. If it doesn't you can add it manually or reinstall git using the album belows options.
 
 If git is still not working when attempting to launch Gazee, you can view a full list of install options for git [here](http://imgur.com/a/cSKmw)
 
