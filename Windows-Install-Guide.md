@@ -50,6 +50,12 @@ You need the command line accessible version of git as well, not github desktop 
 
 You can [get that here](https://git-scm.com/download/win)
 
+The most important option in the install is one you need to select manually as the default install will not provide it:
+
+![git cmd](http://i.imgur.com/eZK3fGn.png)
+
+If git is still not working when attempting to launch Gazee, you can view a full list of install options for git [here](http://imgur.com/a/cSKmw)
+
 ## Install Gazee
 
 Once you have git installed, open either powershell or cmd and navigate to the directory you would like to install Gazee in.
