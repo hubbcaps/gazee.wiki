@@ -44,13 +44,18 @@ In this window, select new and add the full path to the directory that Unrar res
 
 ![Select New](http://i.imgur.com/rIb5K9i.png)
 
+## Install Git
+
+You need the command line accessible version of git as well, not github desktop and not one provided by Cygwin.
+
+You can [get that here](https://git-scm.com/download/win)
+
 ## Install Gazee
 
-Git on Windows is a pain in general. Github Desktop is finicky at the best of times and downright weird at the worst.
+Once you have git installed, open either powershell or cmd and navigate to the directory you would like to install Gazee in.
 
-I suggest something like [babun](https://babun.github.io/), a fully featured Cygwin install with all the normal packages you would want along for the ride for a *nix like shell.
-
-Either way you choose, you will need to git clone Gazee to the path you would like it to be run from.
+    cd C:\your\install\path
+    git clone https://github.com/hubbcaps/gazee.git
 
 ## Start up Gazee
 
