@@ -20,7 +20,7 @@ After this you will be ready to start the very simple gazee installation
 
     git clone https://github.com/hubbcaps/gazee.git /path/to/your/install/gazee
     cd gazee
-    pip install -r requirements.txt
+    pip3 install -r requirements.txt
     python3.6 Gazee.py
 
 Now the application should start up and you can reach it at <your-ip>:4242
@@ -39,7 +39,7 @@ After this you will be ready to start the very simple gazee installation
 
     git clone https://github.com/hubbcaps/gazee.git /path/to/your/install/gazee
     cd gazee
-    pip install -r requirements.txt
+    pip3 install -r requirements.txt
     python3 Gazee.py
 
 Now the application should start up and you can reach it at <your-ip>:4242
