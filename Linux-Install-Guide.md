@@ -4,6 +4,8 @@ It is recommended to use a virtualenv for any install of a standalone python app
 
 [virtualenv](https://pypi.python.org/pypi/virtualenv)
 
+You will need python 3.6 for this. Verify your system has it installed and you are using it to run Gazee.
+
 ## Centos 7
 
 For Centos/RPM Distros, you will need to install unrar from the RPMFusion Repos, unar from the default repositories provided with most RPM distros will NOT WORK.
