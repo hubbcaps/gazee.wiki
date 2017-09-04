@@ -8,6 +8,10 @@ You will need python 3.6 for this. Verify your system has it installed and you a
 
 You will also need to verify you have Unrar installed on your system and it's visible to the user running Gazee.
 
+See here for further instructions on unrar
+
+https://github.com/hubbcaps/gazee#unrar-downloads
+
 ## Centos 7
 
 For Centos/RPM Distros, you will need to install unrar from the RPMFusion Repos, unar from the default repositories provided with most RPM distros will NOT WORK.
