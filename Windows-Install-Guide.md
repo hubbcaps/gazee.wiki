@@ -75,4 +75,13 @@ You can launch through Powershell, CMD or just by doubleclicking the Gazee.py in
 
 Whichever way you choose, Gazee will now be running semi in the foreground. Currently Gazee does not have an associated Windows Service, and I'm not too knowledgable in that area.
 
+ Go to **http://your-ip:4242**
+  
+  Default username and password for the web interface:
+  
+  * **Username:** `admin`
+  * **Password:** `gazee`
+  
+  Proceed to the settings page and change your admin pass, and enter the path to your comic library   and optionally your Mylar DB for better comic info extraction.
+
 If someone has experience or would like to tackle building a Windows Service for Gazee, it would be much appreciated.
