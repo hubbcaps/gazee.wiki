@@ -31,11 +31,14 @@ After this you will be ready to start the very simple gazee installation
     pip3 install -r requirements.txt
     python3.6 Gazee.py
 
-Now the application should start up and you can reach it at <your-ip>:4242
-
-Default username and password is admin/gazee
-
-Begin configuration in the settings view.
+ Go to **http://your-ip:4242**
+  
+  Default username and password for the web interface:
+  
+  * **Username:** `admin`
+  * **Password:** `gazee`
+  
+  Proceed to the settings page and change your admin pass, and enter the path to your comic library   and optionally your Mylar DB for better comic info extraction.
 
 ## Debian/Ubuntu
 
@@ -50,11 +53,14 @@ After this you will be ready to start the very simple gazee installation
     pip3 install -r requirements.txt
     python3 Gazee.py
 
-Now the application should start up and you can reach it at <your-ip>:4242
-
-Default username and password is admin/gazee
-
-Begin configuration in the settings view.
+ Go to **http://your-ip:4242**
+  
+  Default username and password for the web interface:
+  
+  * **Username:** `admin`
+  * **Password:** `gazee`
+  
+  Proceed to the settings page and change your admin pass, and enter the path to your comic library   and optionally your Mylar DB for better comic info extraction.
 
 ## Run as a Daemon
 
